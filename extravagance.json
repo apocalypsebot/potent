@@ -746,5 +746,23 @@
     "activated": "16/10/2026",
     "bot_id": "bot_1774663837390",
     "alias": "ilumine"
+  },
+  "APO-B8D5-B62E-A009-1BDA_bot_1766888920916": {
+    "expire": "02/12/2027",
+    "plan": "1year",
+    "payment_id": "manual",
+    "created": "02/12/2026",
+    "activated": "02/12/2026",
+    "bot_id": "bot_1766888920916",
+    "alias": "san2val"
+  },
+  "APO-B8D5-B62E-A009-1BDA_bot_1763688702432": {
+    "expire": "02/12/2027",
+    "plan": "1year",
+    "payment_id": "manual",
+    "created": "02/12/2026",
+    "activated": "02/12/2026",
+    "bot_id": "bot_1763688702432",
+    "alias": "san2val"
   }
 }
