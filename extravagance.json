@@ -615,11 +615,11 @@
     "bot_id": "bot_1789522656174"
   },
   "APO-9E32-FDB5-0791-8610_bot_1774663837390": {
-    "expire": "15/12/2026",
+    "expire": "20/03/2027",
     "plan": "3months",
     "payment_id": "manual",
-    "created": "16/09/2026",
-    "activated": "16/09/2026",
+    "created": "20/12/2026",
+    "activated": "20/12/2026",
     "bot_id": "bot_1774663837390",
     "alias": "diry"
   },
@@ -764,5 +764,32 @@
     "activated": "02/12/2026",
     "bot_id": "bot_1763688702432",
     "alias": "san2val"
+  },
+  "APO-72B3-36C9-B460-F29F_bot_1789522620975": {
+    "expire": "05/12/2027",
+    "plan": "1year",
+    "payment_id": "manual",
+    "created": "05/12/2026",
+    "activated": "05/12/2026",
+    "bot_id": "bot_1789522620975",
+    "alias": "diddy"
+  },
+  "APO-72B3-36C9-B460-F29F_bot_1774663837390": {
+    "expire": "10/03/2027",
+    "plan": "3months",
+    "payment_id": "manual",
+    "created": "10/12/2026",
+    "activated": "10/12/2026",
+    "bot_id": "bot_1774663837390",
+    "alias": "diry"
+  },
+  "APO-E387-1274-1FB3-3059_bot_1774663837390": {
+    "expire": "18/06/2027",
+    "plan": "6months",
+    "payment_id": "manual",
+    "created": "08/12/2026",
+    "activated": "08/12/2026",
+    "bot_id": "bot_1774663837390",
+    "alias": "jorgecaja"
   }
 }
