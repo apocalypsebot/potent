@@ -791,5 +791,14 @@
     "activated": "08/12/2026",
     "bot_id": "bot_1774663837390",
     "alias": "jorgecaja"
+  },
+  "APO-0000-0000-0000-0001_bot_1774663837390": {
+    "expire": "31/12/2026",
+    "plan": "1month",
+    "payment_id": "manual",
+    "created": "20/12/2026",
+    "activated": "20/12/2026",
+    "bot_id": "bot_1774663837390",
+    "alias": "_test_sync"
   }
 }
