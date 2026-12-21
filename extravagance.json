@@ -678,5 +678,14 @@
     "activated": "08/12/2026",
     "bot_id": "bot_1789522620975",
     "alias": "jorgecaja"
+  },
+  "APO-E387-1274-1FB3-3059_bot_1789522656174": {
+    "expire": "20/03/2027",
+    "plan": "3months",
+    "payment_id": "manual",
+    "created": "20/12/2026",
+    "activated": "20/12/2026",
+    "bot_id": "bot_1789522656174",
+    "alias": "jorgecliente"
   }
 }
